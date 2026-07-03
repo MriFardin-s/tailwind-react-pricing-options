@@ -1,0 +1,112 @@
+[
+  {
+    "id": 101,
+    "name": "Rahat Karim",
+    "email": "rahat.k@example.com",
+    "grades": {
+      "math": 85,
+      "english": 78,
+      "science": 92,
+      "history": 88
+    }
+  },
+  {
+    "id": 102,
+    "name": "Nusrat Jahan",
+    "email": "nusrat.j@example.com",
+    "grades": {
+      "math": 92,
+      "english": 88,
+      "science": 85,
+      "history": 90
+    }
+  },
+  {
+    "id": 103,
+    "name": "Arif Ahmed",
+    "email": "arif.a@example.com",
+    "grades": {
+      "math": 74,
+      "english": 82,
+      "science": 79,
+      "history": 75
+    }
+  },
+  {
+    "id": 104,
+    "name": "Sultana Razia",
+    "email": "sultana.r@example.com",
+    "grades": {
+      "math": 88,
+      "english": 91,
+      "science": 84,
+      "history": 89
+    }
+  },
+  {
+    "id": 105,
+    "name": "Tanvir Hossain",
+    "email": "tanvir.h@example.com",
+    "grades": {
+      "math": 65,
+      "english": 70,
+      "science": 68,
+      "history": 72
+    }
+  },
+  {
+    "id": 106,
+    "name": "Mehedi Hasan",
+    "email": "mehedi.h@example.com",
+    "grades": {
+      "math": 95,
+      "english": 85,
+      "science": 90,
+      "history": 93
+    }
+  },
+  {
+    "id": 107,
+    "name": "Farhana Yasmin",
+    "email": "farhana.y@example.com",
+    "grades": {
+      "math": 81,
+      "english": 79,
+      "science": 83,
+      "history": 80
+    }
+  },
+  {
+    "id": 108,
+    "name": "Sabbir Rahman",
+    "email": "sabbir.r@example.com",
+    "grades": {
+      "math": 70,
+      "english": 75,
+      "science": 72,
+      "history": 68
+    }
+  },
+  {
+    "id": 109,
+    "name": "Jannatul Ferdous",
+    "email": "jannat.f@example.com",
+    "grades": {
+      "math": 89,
+      "english": 94,
+      "science": 87,
+      "history": 91
+    }
+  },
+  {
+    "id": 110,
+    "name": "Rashed Khan",
+    "email": "rashed.k@example.com",
+    "grades": {
+      "math": 77,
+      "english": 80,
+      "science": 75,
+      "history": 78
+    }
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 1500,
+    "currency": "BDT",
+    "billing_cycle": "monthly",
+    "description": "Ideal for those starting their fitness journey with essential access.",
+    "features": [
+      "Access to Cardio & Strength zones",
+      "Locker room & Shower facilities",
+      "Standard gym hours (6:00 AM - 12:00 PM)",
+      "General instructor guidance",
+      "Free High-speed Wi-Fi",
+      "Mobile App: Workout Logging only"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 2500,
+    "popular": true,
+    "currency": "BDT",
+    "billing_cycle": "monthly",
+    "description": "Our most popular plan for consistent trainers who want more variety.",
+    "features": [
+      "Full 24/7 gym access",
+      "All specialized strength equipment",
+      "1 Free Personal Training session/month",
+      "Customized Diet & Nutrition plan",
+      "Unlimited Yoga & Zumba classes",
+      "Mobile App: Progress Tracking & Diet Chart",
+      "5% Discount on Gym Supplements"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Elite Plan",
+    "price": 4500,
+    "currency": "BDT",
+    "billing_cycle": "monthly",
+    "description": "The ultimate high-performance package with dedicated professional support.",
+    "features": [
+      "Includes all Standard features",
+      "Dedicated Personal Trainer (3 sessions/week)",
+      "Sauna, Steam bath & Jacuzzi access",
+      "Bi-weekly Body Composition Analysis (InBody)",
+      "2 Free Monthly Guest Passes",
+      "Mobile App: Direct Messaging with Trainer",
+      "15% Discount on Gym Supplements",
+      "Complimentary Gym T-shirt & Shaker"
+    ]
+  }
+]
